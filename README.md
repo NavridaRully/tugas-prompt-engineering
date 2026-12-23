@@ -13,4 +13,4 @@ Model: openai/gpt-oss-120b (Groq Playground)
 
 Peningkatan terbesar terjadi dari V1 ke V2 (0/5 menjadi 5/5).
 
-Isi: `sampel.txt`, `prompts/`, `outputs/`, `screenshots/`, dan laporan PDF.
+Isi: `sampel.txt`, `prompts/`, `outputs/`, `screenshots/`.
