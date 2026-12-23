@@ -1,0 +1,16 @@
+Ubah log server di dalam delimiter """ menjadi satu objek JSON.
+
+Skema output (harus tepat 5 field ini):
+{
+  "timestamp": string format "YYYY-MM-DD HH:MM:SS",
+  "level": "INFO" | "WARN" | "ERROR",
+  "service": string,
+  "error_code": string | null,
+  "retryable": boolean
+}
+
+Keluarkan hanya JSON, tanpa penjelasan dan tanpa markdown.
+
+"""
+{log}
+"""

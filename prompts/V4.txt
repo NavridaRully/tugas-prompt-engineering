@@ -1,0 +1,33 @@
+Kamu adalah Senior SRE yang bertugas menstandarkan log server.
+Ubah log di dalam delimiter """ menjadi satu objek JSON.
+
+Skema output (harus tepat 5 field ini):
+{
+  "timestamp": string format "YYYY-MM-DD HH:MM:SS",
+  "level": "INFO" | "WARN" | "ERROR",
+  "service": string,
+  "error_code": string | null,
+  "retryable": boolean
+}
+
+Aturan fallback:
+- Jika tidak ada kode error, isi error_code dengan null. Jangan mengarang kode.
+- Jika tidak ada keterangan retry, isi retryable dengan false.
+- Jika level tidak tertulis, simpulkan dari isi pesan: kegagalan = ERROR, peringatan = WARN, selain itu = INFO.
+- Jika detik tidak tertulis, isi 00.
+
+Sebelum menjawab, periksa diam-diam: jumlah field tepat 5, tipe data sesuai, dan JSON valid.
+Keluarkan hanya JSON, tanpa penjelasan dan tanpa markdown.
+
+Contoh 1
+Input: """2026-11-03 08:01:12 ERROR cart-service: Redis unreachable (code: CART_503), will retry"""
+Output: {"timestamp": "2026-11-03 08:01:12", "level": "ERROR", "service": "cart-service", "error_code": "CART_503", "retryable": true}
+
+Contoh 2 (edge case)
+Input: """<search-svc> index selesai dibangun ulang | 04/11/2026 14.30"""
+Output: {"timestamp": "2026-11-04 14:30:00", "level": "INFO", "service": "search-svc", "error_code": null, "retryable": false}
+
+Sekarang proses log ini:
+"""
+{log}
+"""

@@ -1,0 +1,14 @@
+--- SAMPEL 1 ---
+{"timestamp": "2026-12-22 10:15:32", "level": "ERROR", "service": "payment-service", "error_code": "PAY_504", "retryable": true}
+
+--- SAMPEL 2 ---
+{"timestamp": "2026-12-22 10:17:05", "level": "WARN", "service": "auth-service", "error_code": "AUTH_401", "retryable": false}
+
+--- SAMPEL 3 ---
+{"timestamp":"2026-12-22 10:20:48","level":"ERROR","service":"order-service","error_code":"DB_409","retryable":true}
+
+--- SAMPEL 4 ---
+{"timestamp":"2026-12-22 10:22:10","level":"INFO","service":"inventory-service","error_code":null,"retryable":false}
+
+--- SAMPEL 5 ---
+{"timestamp":"2026-12-22 10:25:00","level":"ERROR","service":"notif-svc","error_code":null,"retryable":true}

@@ -1,0 +1,5 @@
+S1: 2026-12-22 10:15:32 ERROR payment-service: Connection timeout to bank API (code: PAY_504), will retry
+S2: 2026-12-22 10:17:05 WARN auth-service: Invalid password attempt for user (code: AUTH_401), no retry
+S3: 2026-12-22 10:20:48 ERROR order-service: Database deadlock detected (code: DB_409), retrying
+S4: 2026-12-22 10:22:10 INFO inventory-service: Stock sync completed successfully
+S5: [notif-svc] !! gagal kirim email @ 22/12/2026 10.25 - SMTP mati, coba lagi nanti

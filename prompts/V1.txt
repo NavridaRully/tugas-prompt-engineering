@@ -1,0 +1,2 @@
+Ubah log ini jadi JSON:
+{log}
